@@ -1,1 +1,1 @@
-Welcome to the Everybook wiki!
+# [The perfect commit 👀](https://github.com/Groupe-1-ODC/Apollon/wiki/The-perfect-commit-👀)
